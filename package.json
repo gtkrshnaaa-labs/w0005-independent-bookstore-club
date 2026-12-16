@@ -1,0 +1,10 @@
+{
+  "name": "w0005-independent-bookstore-club",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design stock independent bookstore scaffold with curated shelves, reading club, events, and visit page.",
+  "scripts": {
+    "serve": "python3 -m http.server 4314 --bind 127.0.0.1"
+  },
+  "author": "gtkrshnaaa"
+}
