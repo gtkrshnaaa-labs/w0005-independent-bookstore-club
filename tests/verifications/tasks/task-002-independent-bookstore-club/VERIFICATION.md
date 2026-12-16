@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-16T10:11:51.506031Z
+- Revision: 2
+- Generated: 2026-12-16T11:45:31.030580Z
 - Project: Margin & Spine Books
 - Target: http://127.0.0.1:4314/
-- Git commit: `ec9f83ab78c59a2971d180e3288fba2066a9b621`
+- Git commit: `9f9967f4832a407cbacf2412e1ab6369bff15b89`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -65,28 +65,28 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/shelves.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-001/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/shelves.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-001/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/shelves.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-001/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/shelves.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-001/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/shelves.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-001/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/shelves.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-001/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/shelves.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-001/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/shelves.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-001/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/shelves.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-001/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/shelves/salt-and-cartography.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-001/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/shelves/salt-and-cartography.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-001/13-detail-mobile.jpg) |
-| club-desktop | `/pages/club.html` | club | yes | passed | 100/100 | PASS | PASS | [club-desktop](screenshots/run-001/14-club-desktop.jpg) |
-| events-desktop | `/pages/events.html` | events | yes | passed | 100/100 | PASS | PASS | [events-desktop](screenshots/run-001/15-events-desktop.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-001/16-visit-desktop.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| catalog-desktop | `/pages/shelves.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg) |
+| catalog-mobile | `/pages/shelves.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg) |
+| catalog-search-results | `/pages/shelves.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg) |
+| catalog-filter | `/pages/shelves.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-002/06-catalog-filter.jpg) |
+| catalog-empty-state | `/pages/shelves.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg) |
+| catalog-quick-look-modal | `/pages/shelves.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
+| tray-empty-desktop | `/pages/shelves.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg) |
+| tray-filled-desktop | `/pages/shelves.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg) |
+| catalog-favorites | `/pages/shelves.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg) |
+| detail-desktop | `/pages/shelves/salt-and-cartography.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-002/12-detail-desktop.jpg) |
+| detail-mobile | `/pages/shelves/salt-and-cartography.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-002/13-detail-mobile.jpg) |
+| club-desktop | `/pages/club.html` | club | yes | passed | 100/100 | PASS | PASS | [club-desktop](screenshots/run-002/14-club-desktop.jpg) |
+| events-desktop | `/pages/events.html` | events | yes | passed | 100/100 | PASS | PASS | [events-desktop](screenshots/run-002/15-events-desktop.jpg) |
+| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-002/16-visit-desktop.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -98,13 +98,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -116,13 +116,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-desktop
 
-![catalog-desktop](screenshots/run-001/03-catalog-desktop.jpg)
+![catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: catalog
@@ -134,13 +134,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-catalog-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-catalog-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-mobile
 
-![catalog-mobile](screenshots/run-001/04-catalog-mobile.jpg)
+![catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: catalog
@@ -152,13 +152,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-catalog-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-catalog-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-search-results
 
-![catalog-search-results](screenshots/run-001/05-catalog-search-results.jpg)
+![catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: search
@@ -170,13 +170,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-catalog-search-results.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-catalog-search-results.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-filter
 
-![catalog-filter](screenshots/run-001/06-catalog-filter.jpg)
+![catalog-filter](screenshots/run-002/06-catalog-filter.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: filter
@@ -188,13 +188,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-catalog-filter.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-catalog-filter.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-empty-state
 
-![catalog-empty-state](screenshots/run-001/07-catalog-empty-state.jpg)
+![catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: search
@@ -206,13 +206,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-catalog-empty-state.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-catalog-empty-state.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-quick-look-modal
 
-![catalog-quick-look-modal](screenshots/run-001/08-catalog-quick-look-modal.jpg)
+![catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: quick look dialog
@@ -224,13 +224,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-catalog-quick-look-modal.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-catalog-quick-look-modal.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### tray-empty-desktop
 
-![tray-empty-desktop](screenshots/run-001/09-tray-empty-desktop.jpg)
+![tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: tray drawer
@@ -242,13 +242,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-tray-empty-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-tray-empty-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### tray-filled-desktop
 
-![tray-filled-desktop](screenshots/run-001/10-tray-filled-desktop.jpg)
+![tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: tray drawer
@@ -260,13 +260,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-tray-filled-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-tray-filled-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-favorites
 
-![catalog-favorites](screenshots/run-001/11-catalog-favorites.jpg)
+![catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg)
 
 - Page: `/pages/shelves.html`
 - Feature: favorites
@@ -278,13 +278,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-catalog-favorites.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-catalog-favorites.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### detail-desktop
 
-![detail-desktop](screenshots/run-001/12-detail-desktop.jpg)
+![detail-desktop](screenshots/run-002/12-detail-desktop.jpg)
 
 - Page: `/pages/shelves/salt-and-cartography.html`
 - Feature: item detail
@@ -296,13 +296,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/12-detail-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/12-detail-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### detail-mobile
 
-![detail-mobile](screenshots/run-001/13-detail-mobile.jpg)
+![detail-mobile](screenshots/run-002/13-detail-mobile.jpg)
 
 - Page: `/pages/shelves/salt-and-cartography.html`
 - Feature: item detail
@@ -314,13 +314,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/13-detail-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/13-detail-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### club-desktop
 
-![club-desktop](screenshots/run-001/14-club-desktop.jpg)
+![club-desktop](screenshots/run-002/14-club-desktop.jpg)
 
 - Page: `/pages/club.html`
 - Feature: club
@@ -332,13 +332,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/14-club-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/14-club-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### events-desktop
 
-![events-desktop](screenshots/run-001/15-events-desktop.jpg)
+![events-desktop](screenshots/run-002/15-events-desktop.jpg)
 
 - Page: `/pages/events.html`
 - Feature: events
@@ -350,13 +350,13 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/15-events-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/15-events-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### visit-desktop
 
-![visit-desktop](screenshots/run-001/16-visit-desktop.jpg)
+![visit-desktop](screenshots/run-002/16-visit-desktop.jpg)
 
 - Page: `/pages/visit.html`
 - Feature: visit
@@ -368,14 +368,15 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/16-visit-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/16-visit-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
-- Revision 1 passed automated Playwright, axe, and visual review with zero blocking findings.
+- Revision 1 passed the initial implementation audit at 100/100.
+- Revision 2 replaces the shared design-stock template with a bespoke visual system for this repository and recaptures every required state with zero blocking findings.
 
 ## Blocked and Untested Items
 
@@ -390,14 +391,15 @@ Complete Independent bookstore and reading club site for Margin & Spine Books, c
 
 ## Existing Evidence Audit
 
-- Repository was a scaffold template with no prior verification package.
-- All package files, screenshot hashes, Markdown links, PDF, and seal were generated and audited in revision 1.
+- Revision 1 was verified at 100/100 as the implementation baseline.
+- Revision 2 audits the bespoke redesign, preserving revision 1 screenshots under `screenshots/run-001` and sealing fresh evidence under `screenshots/run-002`.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | verified | 100/100 | run-001 | 16 | 2026-12-16T10:11:51.506031Z |
+| 1 | verified | 100/100 | run-001 | 16 | baseline |
+| 2 | verified | 100/100 | run-002 | 16 | 2026-12-16T11:45:31.030580Z |
 
 ## Verification Seal
 
