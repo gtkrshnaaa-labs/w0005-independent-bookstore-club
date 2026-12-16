@@ -4,7 +4,7 @@
     <base href="./" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Margin & Spine Books | Independent bookstore and reading club</title>
+    <title>Margin &amp; Spine Books | Independent bookstore and reading club</title>
     <meta name="description" content="Design stock independent bookstore scaffold with curated shelves, reading club, events, and visit page." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,58 +17,93 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="home">
+  <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
     <main id="main-content" class="page-main" tabindex="-1">
-      <section class="page-hero">
-        <p class="eyebrow">Independent bookstore</p>
-        <h1>Shelves built one staff recommendation at a time.</h1>
-        <p class="lede">A design stock bookstore scaffold with curated shelves, a reading club, events, and a reading list that persists locally.</p>
-      </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Independent bookstore</p>
+            <h1 id="hero-title">Shelves built one staff recommendation at a time.</h1>
+            <p class="lede">A small bookshop with curated shelves, a monthly reading club, and a calendar of readings and late-night browsing.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="pages/shelves.html">Browse the shelves</a>
+              <a class="btn btn--ghost" href="pages/club.html">Join the reading club</a>
+            </div>
+          </div>
+          <div class="hero__media" style="--tint: #f0e8da">
+            <img src="assets/images/items/salt-and-cartography.png" alt="Salt and Cartography" width="720" height="720" decoding="async" />
+            <span class="badge">Staff pick</span>
           </div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Shelf catalog template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Book detail template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Club and events routes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="featured-title">Start with three books.</h2>
+          </div>
+          <a class="text-link" href="pages/shelves.html">View all books</a>
+        </div>
+        <div id="featured-grid" class="item-grid item-grid--three"></div>
+      </section>
+
+      <section class="story-band" aria-labelledby="story-title">
+        <div class="story-band__inner">
+          <div>
+            <p class="eyebrow">About the book list</p>
+            <h2 id="story-title">A short shelf is easier to trust.</h2>
+            <p>We only keep books we can talk about. Every spine on the table has a short note from the person who chose it, and if we do not have what you need we will order it in.</p>
+            <a class="text-link" href="pages/events.html">See what is on this month</a>
+          </div>
+          <dl class="fact-row"><div><dt>Hours</dt><dd>Tue - Sun, 10:00 - 20:00</dd></div><div><dt>Club</dt><dd>Last Thursday monthly</dd></div><div><dt>Events</dt><dd>Readings and launches</dd></div></dl>
         </div>
       </section>
 
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+      <section class="visit-band" aria-labelledby="visit-title">
+        <div class="visit-band__inner">
+          <div>
+            <p class="eyebrow">Visit</p>
+            <h2 id="visit-title">Stay for a reading or a long browse.</h2>
+            <p>The shop stays open late on Fridays and hosts readings, launches, and the monthly reading club. Everyone is welcome.</p>
+          </div>
+          <div class="visit-band__meta">
+            <div><span>Open</span><strong>Tue - Sun, 10:00 - 20:00</strong></div><div><span>Shop</span><strong>12 Margin Street</strong></div>
+            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

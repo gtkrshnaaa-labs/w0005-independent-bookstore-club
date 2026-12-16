@@ -4,7 +4,7 @@
     <base href="../" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Visit | Margin & Spine</title>
+    <title>Visit | Margin &amp; Spine</title>
     <meta name="description" content="Design stock independent bookstore scaffold with curated shelves, reading club, events, and visit page." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="visit">
+  <body data-page="visit" data-nav="visit">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Come in</p>
         <h1>Find the shop and stay a while.</h1>
-        <p class="lede">Visit scaffold with hours, address, ordering notes, and neighborhood context.</p>
+        <p class="lede">We are on Margin Street, a few doors down from the old cinema. There is a reading bench by the window and no rush to leave.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Visit">
+        <div class="info-block">
+          <h2>Hours</h2>
+          <p>Tuesday to Sunday 10:00 to 20:00. Closed Mondays except by appointment for school groups.</p>
+          <ul class="info-list"><li>Late until 21:00 on Fridays</li><li>Reading club at 19:00 on the last Thursday</li><li>Holiday hours posted by the door</li></ul>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Hours panel</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Address block</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Shop notes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Find the shop</h2>
+          <p>12 Margin Street. The front door is step-free. The side door on Margin Lane opens for events and has a lower threshold.</p>
+          <ul class="info-list"><li>5 minutes from the metro at Old Town</li><li>Bus 22 stops on the corner</li><li>No customer parking on site</li></ul>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Ordering and holds</h2>
+          <p>Looking for a specific title? We can order most print books in two to four days. Staff picks are listed on the shelves page with our notes.</p>
+          <ul class="info-list"><li>Special orders by phone or email</li><li>Reading list holds kept for three days</li><li>Gift wrapping at the counter</li></ul>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

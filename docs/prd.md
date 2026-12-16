@@ -3,7 +3,7 @@
 - Repository: `w0005-independent-bookstore-club`
 - Concept: Independent bookstore and reading club
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Classic obsidian amber
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Classic obsidian amber theme: pitch black canvas, layered charcoal surfaces, amb
 
 ## 13. Scaffold Status
 The repo contains this PRD, the shared shell, themed placeholders, Docker config, and lifecycle scripts. Catalog data, content, interactions, and tests remain for later tasks.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.
