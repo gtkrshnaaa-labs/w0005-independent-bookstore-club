@@ -105,4 +105,5 @@ w0005-independent-bookstore-club/
 
 ## Design Direction
 
-Classic obsidian amber: canvas `#000000`, accent `#ff9500`, primary button `#ff9500`. Display headings use `'Newsreader', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Literary reading room and library index: stacked newspaper masthead, ruled mono nav, index-card catalog rows with NO. counters, double-border book plates, reading-room dark panels, and hold-slip drawer. Bespoke stylesheet: `src/styles/site.css`.
+
