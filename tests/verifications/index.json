@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Margin & Spine Books",
-  "updated_at": "2026-12-16T11:45:31.930368Z",
+  "updated_at": "2026-12-17T00:51:33.669561Z",
   "packages": [
     {
       "id": "task-002-independent-bookstore-club",
       "path": "tasks/task-002-independent-bookstore-club",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "2f24de1e0728a7c7f25f4e1916c1bc42a32330ce2e142bf77cdc94c2ffe3d3bf"
+      "seal": "16757960f59ea8fe67c51e1deaad0200571f97f3d3acd66c7da682912fcfb5bf"
     }
   ]
 }

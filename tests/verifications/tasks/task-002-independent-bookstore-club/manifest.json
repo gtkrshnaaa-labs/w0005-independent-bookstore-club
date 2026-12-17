@@ -26,16 +26,16 @@
     "title": "Margin & Spine Books complete site from PRD",
     "summary": "Design stock independent bookstore scaffold with curated shelves, reading club, events, and visit page.",
     "status": "verified",
-    "revision": 2,
-    "created_at": "2026-12-16T11:45:31.030580Z",
-    "sealed_at": "2026-12-16T11:45:31.030580Z"
+    "revision": 3,
+    "created_at": "2026-12-17T00:51:31.083456Z",
+    "sealed_at": "2026-12-17T00:51:31.083456Z"
   },
   "project": {
     "name": "Margin & Spine Books",
     "path": "w0005-independent-bookstore-club",
     "branch": "devv",
-    "commit": "9f9967f4832a407cbacf2412e1ab6369bff15b89",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "e458f36abd8eb5c4c6f39ba12d5262b143707997",
+    "task_file": "tasks/004-fix-reported-layout-bugs.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "2d44ec50ac2ed05ddf78a379bcdbca00a546bf4d0c10b8cc2f5e92665a3c5f95",
-      "bytes": 267745
+      "sha256": "2de1c37cc3d48848ab3900c08035ee9ef4afd82addf1195f4e44c74ba3413c72",
+      "bytes": 262586
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a7e5d1e7c9e8fe81fd77325c607cc74f6819b195660c8fd1353919dd7efe0949",
-      "bytes": 189676
+      "sha256": "60a9cbdce6e2d44f57cc7626cb49207e9dc7299be30feb3d5d4f0bc3fe33ae2b",
+      "bytes": 192498
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/shelves.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0886aa45228869737e13251c2ea12a3229f95fb9ee32219a04d57c19ed10a320",
-      "bytes": 241926
+      "sha256": "3f3fde087f85839133a4eacbb4dd64980b96dd48faeb1a06d9b15011454680cf",
+      "bytes": 231930
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-003/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/shelves.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "da71cf8b5504e2a15a2ba71c9282b3d78c349f5a57488bae7bb20d6547a85216",
-      "bytes": 169417
+      "sha256": "b77245e5142cf8ffe58586fb8fef84f29c9364583fe4c99b1b880d2c5baf83f8",
+      "bytes": 167579
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-003/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/shelves.html",
       "feature": "search",
@@ -176,7 +176,7 @@
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-003/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/shelves.html",
       "feature": "filter",
@@ -196,7 +196,7 @@
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-003/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/shelves.html",
       "feature": "search",
@@ -216,7 +216,7 @@
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-003/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/shelves.html",
       "feature": "quick look dialog",
@@ -236,7 +236,7 @@
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/shelves.html",
       "feature": "tray drawer",
@@ -256,7 +256,7 @@
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/shelves.html",
       "feature": "tray drawer",
@@ -276,7 +276,7 @@
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-003/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/shelves.html",
       "feature": "favorites",
@@ -296,7 +296,7 @@
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-003/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/shelves/salt-and-cartography.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b9665b84800986de001287e63f08fa3bf908ce6201fb021b57409e4c401ede71",
-      "bytes": 242329
+      "sha256": "58757d6e746ef36997fb2348b6b34f846c8cb68185ca5b47580eebcde9a60536",
+      "bytes": 232891
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-003/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/shelves/salt-and-cartography.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "03cfe1021442bb6493217ae3316bf6c144bfd75b199aea1073cbc5d1abe912ba",
-      "bytes": 178880
+      "sha256": "ef0fd1e41a0843b06b7a43b1c342160bf3dcd8f67403c48326c97f2c9050cfa7",
+      "bytes": 186999
     },
     {
       "id": "club-desktop",
       "file": "14-club-desktop.jpg",
-      "relativePath": "screenshots/run-002/14-club-desktop.jpg",
+      "relativePath": "screenshots/run-003/14-club-desktop.jpg",
       "state": "desktop",
       "page": "/pages/club.html",
       "feature": "club",
@@ -356,7 +356,7 @@
     {
       "id": "events-desktop",
       "file": "15-events-desktop.jpg",
-      "relativePath": "screenshots/run-002/15-events-desktop.jpg",
+      "relativePath": "screenshots/run-003/15-events-desktop.jpg",
       "state": "desktop",
       "page": "/pages/events.html",
       "feature": "events",
@@ -376,7 +376,7 @@
     {
       "id": "visit-desktop",
       "file": "16-visit-desktop.jpg",
-      "relativePath": "screenshots/run-002/16-visit-desktop.jpg",
+      "relativePath": "screenshots/run-003/16-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -395,15 +395,15 @@
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T11:45:31.030580Z",
-    "markdownSha256": "199a1985ef0e0bc27b1147ee8bd14d8f5e33b344af4df8e8ba9f03d002a5c3e6",
-    "pdfSha256": "fec891b6df8aa900fb253277a43ead1f7bd1018e42b8b5062e2bd82d6cf6563f",
-    "seal": "2f24de1e0728a7c7f25f4e1916c1bc42a32330ce2e142bf77cdc94c2ffe3d3bf"
+    "runAt": "2026-12-17T00:51:31.083456Z",
+    "markdownSha256": "6c080009212fa38de63ac9b9b88a24357d25465842ae789cdb56d405b51b46ff",
+    "pdfSha256": "f8572f8863fe68478088f32bc845c348a17862db31782368332e80fded576ccb",
+    "seal": "16757960f59ea8fe67c51e1deaad0200571f97f3d3acd66c7da682912fcfb5bf"
   },
   "summary": {
     "total": 16,
@@ -430,11 +430,19 @@
       "runId": "run-002",
       "date": "2026-12-16T11:45:31.030580Z",
       "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 16 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T00:51:31.083456Z",
+      "summary": "Revision 3 fixes reported layout defects and recaptures 16 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "2f24de1e0728a7c7f25f4e1916c1bc42a32330ce2e142bf77cdc94c2ffe3d3bf",
+    "digest": "16757960f59ea8fe67c51e1deaad0200571f97f3d3acd66c7da682912fcfb5bf",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
