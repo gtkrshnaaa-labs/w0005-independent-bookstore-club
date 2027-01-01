@@ -19,8 +19,8 @@
       "Paperback",
       "248"
     ],
-    "tint": "#f0e8da",
-    "image": "assets/images/items/salt-and-cartography.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/salt-and-cartography.jpg",
     "facts": [
       [
         "Author",
@@ -76,8 +76,8 @@
       "Paperback",
       "312"
     ],
-    "tint": "#f1e9dd",
-    "image": "assets/images/items/small-engine-repair.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/small-engine-repair.jpg",
     "facts": [
       [
         "Author",
@@ -133,8 +133,8 @@
       "Hardcover",
       "184"
     ],
-    "tint": "#ebe4d7",
-    "image": "assets/images/items/night-bus-atlas.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/night-bus-atlas.jpg",
     "facts": [
       [
         "Author",
@@ -190,8 +190,8 @@
       "Hardcover",
       "208"
     ],
-    "tint": "#e9ecdf",
-    "image": "assets/images/items/paper-garden.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/paper-garden.jpg",
     "facts": [
       [
         "Author",
@@ -247,8 +247,8 @@
       "Paperback",
       "96"
     ],
-    "tint": "#eee7db",
-    "image": "assets/images/items/borrowed-weather.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/borrowed-weather.jpg",
     "facts": [
       [
         "Author",
@@ -304,8 +304,8 @@
       "Paperback",
       "368"
     ],
-    "tint": "#f0e7da",
-    "image": "assets/images/items/house-of-strings.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/house-of-strings.jpg",
     "facts": [
       [
         "Author",
@@ -361,8 +361,8 @@
       "Hardcover",
       "216"
     ],
-    "tint": "#ebe9dd",
-    "image": "assets/images/items/field-guide-to-walking.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/field-guide-to-walking.jpg",
     "facts": [
       [
         "Author",
@@ -418,8 +418,8 @@
       "Hardcover",
       "272"
     ],
-    "tint": "#eae4d8",
-    "image": "assets/images/items/midnight-radio.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/midnight-radio.jpg",
     "facts": [
       [
         "Author",

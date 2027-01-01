@@ -1,26 +1,50 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T00:51:33.669561Z",
-  "project": "Margin & Spine Books",
-  "packages": [
+  "project": "w0005-independent-bookstore-club",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T08:21:03.534Z",
+  "screenshots": [
     {
-      "id": "task-002-independent-bookstore-club",
-      "path": "tasks/task-002-independent-bookstore-club",
-      "revision": 3,
-      "score": 100,
-      "evidence": "16/16",
-      "seal": "16757960f59ea8fe67c51e1deaad0200571f97f3d3acd66c7da682912fcfb5bf"
+      "id": "01",
+      "file": "screenshots/w0005-independent-bookstore-club/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 143851,
+      "sha256": "75b6db78a486bd775c3ed58d7abebb334e564611fc67410f69b81863ced289c2"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0005-independent-bookstore-club/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 455833,
+      "sha256": "0253bb44d3cdc5f844bbbc73a17b26812226083bc5b4b2e1380c247e9648074e"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0005-independent-bookstore-club/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/shelves.html)",
+      "bytes": 283317,
+      "sha256": "7f4a6b0daba00f7c68b0d9616c875cf174ba799e9372a33373ce5a242a08aa12"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0005-independent-bookstore-club/05-detail-desktop.jpg",
+      "label": "Item Detail (Salt and Cartography)",
+      "bytes": 423907,
+      "sha256": "8a4e99f8a6302427490069aecca38ba87b460fb3c3dec3c2e9825d34a2043a8f"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0005-independent-bookstore-club/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 67595,
+      "sha256": "37504944b5da665ee700e4566a96c45251c0a3926be43684445455f1a178bfdd"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0005-independent-bookstore-club/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 334195,
+      "sha256": "0503a0362a1d9f6a5652de9f4e06a87faaed7b3a2714e7787ea89e696881605f"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 16,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "52be7fc6c7d7c4312600aaca9428ebd120e0cb20c88f6c631f8ea0907d9c88e9"
+  "browserErrors": []
 }
