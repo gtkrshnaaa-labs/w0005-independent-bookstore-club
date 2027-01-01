@@ -1,21 +1,21 @@
 {
   "project": "w0005-independent-bookstore-club",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T08:21:03.534Z",
+  "generatedAt": "2027-01-01T12:28:44.089Z",
   "screenshots": [
     {
       "id": "01",
       "file": "screenshots/w0005-independent-bookstore-club/01-home-hero-desktop.jpg",
       "label": "Home Hero (Desktop 1440x900)",
-      "bytes": 143851,
-      "sha256": "75b6db78a486bd775c3ed58d7abebb334e564611fc67410f69b81863ced289c2"
+      "bytes": 136402,
+      "sha256": "ef93ce1b7b2ab4ddacca4f248cc75d9ec557111bee70af75acde1e6ecfe22916"
     },
     {
       "id": "02",
       "file": "screenshots/w0005-independent-bookstore-club/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 455833,
-      "sha256": "0253bb44d3cdc5f844bbbc73a17b26812226083bc5b4b2e1380c247e9648074e"
+      "bytes": 413310,
+      "sha256": "e6362438d6cfa05b0c80a8126dc18e59656962521556b38f7b0c1da55ed09229"
     },
     {
       "id": "03",
@@ -35,15 +35,15 @@
       "id": "05",
       "file": "screenshots/w0005-independent-bookstore-club/08-home-hero-mobile.jpg",
       "label": "Home Hero (Mobile 390x844)",
-      "bytes": 67595,
-      "sha256": "37504944b5da665ee700e4566a96c45251c0a3926be43684445455f1a178bfdd"
+      "bytes": 59710,
+      "sha256": "8a32dcfb5bf93958c7fc3182f98ccb1f9d4e154d4896d94b879e8fe162654247"
     },
     {
       "id": "06",
       "file": "screenshots/w0005-independent-bookstore-club/09-home-full-mobile.jpg",
       "label": "Home Full Page (Mobile)",
-      "bytes": 334195,
-      "sha256": "0503a0362a1d9f6a5652de9f4e06a87faaed7b3a2714e7787ea89e696881605f"
+      "bytes": 299564,
+      "sha256": "7fb2e867a2d3fc9f1434144d7239e5934a4eec1ede23e9073cbc9c62f3d4472f"
     }
   ],
   "browserErrors": []
